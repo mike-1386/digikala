@@ -1,0 +1,332 @@
+header>div.top{
+    padding: 20px;
+    direction: rtl;
+    text-align: justify;
+    white-space: nowrap;
+}
+header>div.top::after{
+    content: "";
+    display: inline-block;
+    width: 100%;
+}
+header>div.top > *{
+    display: inline-block;
+    vertical-align: middle;
+}
+.logodigikala{
+    width: 200px;
+}
+
+.searchbox{
+    display: inline-block;
+    vertical-align: middle;
+    width: 600px;
+    height: 45px;
+    line-height: 45px;
+    border-radius: 30px;
+    background-color: rgb(228, 227, 227);
+    overflow: hidden;
+    margin-right: -200px;
+}
+.searchbox input{
+    border: none;
+    outline: none;
+    width: 100%;
+    background: transparent;
+    font-weight: bold;
+    font-size: large;
+    vertical-align: middle;
+}
+.searchbox span{
+    margin: 0 15px;
+    vertical-align: middle;
+}
+.notifs{
+    margin-left: -200px;
+}
+.sign{
+    font-size: large;
+    border-radius: 6px;
+    border: 1px solid rgb(228, 227, 227);
+    padding: 6px;
+    margin-left: -300px;
+}
+.basket{
+    margin-right: -100px;
+    border-right: 1px solid rgb(228, 227, 227);
+    padding-right: 20px;
+}
+.menu{
+    direction: rtl;
+    font-size: medium;
+    font-weight: bold;
+}
+.menu > *{
+    display: inline-block;
+    vertical-align: middle;
+}
+.menu img{
+    width: 18px;
+    height: 18px;
+    margin-left: 5px;
+}
+.menu span{
+    margin-left: 20px;
+}
+.address{
+    margin-right: 290px;
+    border: 1px;
+    padding: 10px;
+    padding-left: 5px;
+    border-radius: 50px;
+    color: orangered;
+    background: transparent;
+    background-color: rgb(255, 236, 230);
+}
+.address img,
+.address span{
+    display: inline-block;
+    vertical-align: middle;
+}
+.Q{
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 20px;
+    direction: rtl;
+    font-weight: bold;
+    border-right: 1px solid rgb(228, 227, 227);
+    padding-right: 10px;
+}
+.Q span{
+    display: inline-block;
+    margin-left: 2px;
+}
+.main{
+    display: inline-block;
+    vertical-align: middle;
+    border-right: 1px solid rgb(228, 227, 227);
+    padding-right: 10px;
+}
+.main img,
+.main span{
+    display: inline-block;
+    vertical-align: middle;
+}
+.highlites{
+    direction: rtl;
+    padding: 10px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    white-space: nowrap;
+}
+.highlite{
+    display: inline-block;
+    vertical-align: top;
+    text-align: center;
+    margin-left: 16px;
+}
+.highlite:last-child{
+    margin-left: 0;
+}
+.highlite img{
+    display: block;
+    margin: 0 auto;
+    border: 2px solid purple;
+    width: 75px;
+    height: 75px;
+    border-radius: 100px;
+    padding: 3px;
+}
+.highlite span{
+    display: block;
+    margin-top: 10px;
+    width: 100px;
+    word-wrap: break-word;
+    font-weight: 550;
+    text-align: center;
+}
+.banners{
+    direction: rtl;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    white-space: nowrap;
+}
+.banner{
+    display: inline-block;
+    min-width: 100%;
+    scroll-snap-align: start;
+    direction: ltr;
+}
+.banner img{
+    width: 100%;
+    display: block;
+}
+.icons{
+    direction: rtl;
+    padding-top: 10px;
+    padding-right: 47px;
+    white-space: nowrap;
+}
+.icon{
+    display: inline-block;
+    vertical-align: top;
+    text-align: center;
+    margin-left: 50px;
+}
+.icon:last-child{
+    margin-left: 0;
+}
+.icon img{
+    display: block;
+    margin: 0 auto;
+    width: 55px;
+    height: 55px;
+    border: 1px;
+    border-radius: 100px;
+}
+.icon span{
+    display: block;
+    text-align: center;
+    width: 80px;
+    word-wrap: break-word;
+    font-weight: 550;
+}
+.more{
+    background-color: rgb(228, 227, 227);
+}
+.excitings{
+    height: 300px;
+    background-color: rgb(100, 2, 2);
+    border: 1px;
+    border-radius: 10px;
+    direction: rtl;
+    overflow-x: auto;
+    margin-top: 30px;
+    white-space: nowrap;
+}
+.excitings > *{
+    display: inline-block;
+    vertical-align: top;
+    margin-left: 5px;
+}
+.Offer{
+    font-size: xx-large;
+    font-weight: bolder;
+    font-style: italic;
+    color: aliceblue;
+    padding-right: 50px;
+    padding-top: 30px;
+}
+.See{
+    font-weight: bolder;
+    color: aliceblue;
+    padding-top: 110px;
+    padding-right: 40px;
+    font-size: large;
+}
+.shegeft{
+    display: inline-block;
+    vertical-align: top;
+    text-align: center;
+}
+.exciting{
+    background-color: whitesmoke;
+    border: 1px;
+    width: 170px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: inline-block;
+    vertical-align: top;
+    white-space: normal;
+}
+.exciting img{
+    width: 140px;
+    height: 140px;
+    margin: auto;
+    display: block;
+    border-radius: 10px;
+}
+.exciting span{
+    word-wrap: break-word;
+    padding: 10px;
+}
+.des{
+    display: block;
+    direction: rtl;
+    text-align: right;
+}
+.pr{
+    display: block;
+    direction: ltr;
+    transform: translateY(-10px);
+    font-weight: bold;
+}
+.exciting del{
+    margin-left: 10px;
+}
+.specials{
+    direction: rtl;
+    white-space: nowrap;
+}
+.special{
+    display: inline-block;
+    margin-left: 10px;
+}
+.special:last-child{
+    margin-left: 0;
+}
+.special img{
+    border-radius: 20px;
+    width: 326px;
+    height: auto;
+}
+.marketis{
+    height: 100px;
+    background-color: rgb(228, 227, 227);
+    margin-top: 10px;
+    border-radius: 10px;
+    direction: rtl;
+    white-space: nowrap;
+}
+.marketis > *{
+    display: inline-block;
+    vertical-align: middle;
+}
+.kalaha{
+    direction: rtl;
+    margin-inline-start: auto;
+}
+.kalaha img,
+.kalaha span{
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 10px;
+}
+.kalaha img{
+    background: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 100px;
+    padding: 10px;
+}
+.kalaha span{
+    font-weight: bolder;
+    color: rgb(2, 184, 2);
+    background-color: white;
+    border-radius: 30px;
+    padding: 20px;
+    font-size: large;
+}
+.hora{
+    display: inline-block;
+    vertical-align: middle;
+}
+.hora img,
+.hora span{
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 12px;
+}
+.hora3{
+    margin-right: 20px;
+}
